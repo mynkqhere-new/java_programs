@@ -10,7 +10,7 @@ class Outside {
     }
 }
 
-public class Main4 {
+public class InnerClassDemo {
     public static void main(String[] args) {
         Outside out = new Outside();
         out.temperature();
